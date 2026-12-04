@@ -1,0 +1,43 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+
+# Dados privados
+data/bronze/
+data/silver/
+data/raw/
+
+# Backups e arquivos temporarios
+*.bak
+*.bak.*
+*.zip
+*.sha256
+*.tmp
+*.log
+logs/
+backups/
+
+# Power BI
+*.pbix
+*.pbit
+*.abf
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store

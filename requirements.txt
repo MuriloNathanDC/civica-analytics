@@ -1,0 +1,8 @@
+﻿requests
+pandas
+pyarrow
+pyyaml
+tenacity
+pytest
+python-dotenv
+rich

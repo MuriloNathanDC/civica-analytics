@@ -1,0 +1,3694 @@
+{
+  "municipio": "Carambei",
+  "arquivos_processados": 120,
+  "registros_bronze": 35134,
+  "registros_silver": 35134,
+  "bytes_bronze": 19705679,
+  "bytes_silver": 3694415,
+  "duplicatas_preservadas": 220,
+  "reconciliacao_2025": [
+    {
+      "endpoint": "despesas",
+      "campo": "valorEmpenhado",
+      "referencia": "191833420.08",
+      "calculado": "191833420.08",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "despesas",
+      "campo": "valorAnulado",
+      "referencia": "16646010.46",
+      "calculado": "16646010.46",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "despesas",
+      "campo": "valorLiquidado",
+      "referencia": "182131877.29",
+      "calculado": "182131877.29",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "despesas",
+      "campo": "valorPago",
+      "referencia": "180247543.50",
+      "calculado": "180247543.50",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "receitas",
+      "campo": "valorArrecadado",
+      "referencia": "183320864.59",
+      "calculado": "183320864.59",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "campo": "valorOrcado",
+      "referencia": "265913915.54",
+      "calculado": "265913915.54",
+      "diferenca": "0.00",
+      "status": "OK"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "campo": "valorOrcado",
+      "referencia": "287708523.87",
+      "calculado": "287708523.87",
+      "diferenca": "0.00",
+      "status": "OK"
+    }
+  ],
+  "particoes": [
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 1,
+      "competencia": "2025-01",
+      "data_posicao": "2025-01-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 326,
+      "registros_silver": 326,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "edeae431dab886c4f75d668017a436eafe55863186006fdd5e52b21fc5573718",
+      "bytes_bronze": 182553,
+      "bytes_silver": 34309,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-01.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "20043403.02",
+        "valorAnulado": "12337.60",
+        "valorLiquidado": "8569649.03",
+        "valorPago": "7807835.88",
+        "valorRetido": "1541917.57"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "20043403.02",
+        "valorAnulado": "12337.60",
+        "valorLiquidado": "8569649.03",
+        "valorPago": "7807835.88",
+        "valorRetido": "1541917.57"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 2,
+      "competencia": "2025-02",
+      "data_posicao": "2025-02-28",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 499,
+      "registros_silver": 499,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7cc89fa87af4e95359094df2c724063ef01ecaa827e40cf2df2a9e0cf2a18a4a",
+      "bytes_bronze": 278254,
+      "bytes_silver": 45943,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-02.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "22884867.50",
+        "valorAnulado": "26857.33",
+        "valorLiquidado": "10076503.80",
+        "valorPago": "9282790.97",
+        "valorRetido": "1604869.34"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "22884867.50",
+        "valorAnulado": "26857.33",
+        "valorLiquidado": "10076503.80",
+        "valorPago": "9282790.97",
+        "valorRetido": "1604869.34"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 3,
+      "competencia": "2025-03",
+      "data_posicao": "2025-03-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 454,
+      "registros_silver": 454,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ef2855421a065504a115ee56f9b5e27febd9c002fbe59fabf04de42c9714f3e6",
+      "bytes_bronze": 254277,
+      "bytes_silver": 43234,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-03.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "11549056.27",
+        "valorAnulado": "26047.88",
+        "valorLiquidado": "11487068.50",
+        "valorPago": "11513918.44",
+        "valorRetido": "1784981.12"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "11549056.27",
+        "valorAnulado": "26047.88",
+        "valorLiquidado": "11487068.50",
+        "valorPago": "11513918.44",
+        "valorRetido": "1784981.12"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 4,
+      "competencia": "2025-04",
+      "data_posicao": "2025-04-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 494,
+      "registros_silver": 494,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "40925ef921c96153044fb16481261f2218b1bd19e6bf943be8e3ff718023b615",
+      "bytes_bronze": 276754,
+      "bytes_silver": 46173,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-04.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "18169379.23",
+        "valorAnulado": "3935.61",
+        "valorLiquidado": "14473011.57",
+        "valorPago": "14233336.98",
+        "valorRetido": "1804243.88"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "18169379.23",
+        "valorAnulado": "3935.61",
+        "valorLiquidado": "14473011.57",
+        "valorPago": "14233336.98",
+        "valorRetido": "1804243.88"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 5,
+      "competencia": "2025-05",
+      "data_posicao": "2025-05-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 500,
+      "registros_silver": 500,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "5bb213d5a9f6e8cf23811da5854d0287bea0a0f5784da6c642cd1d883e54e470",
+      "bytes_bronze": 279607,
+      "bytes_silver": 46238,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-05.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "13059986.23",
+        "valorAnulado": "117880.57",
+        "valorLiquidado": "17067975.06",
+        "valorPago": "15329406.55",
+        "valorRetido": "1835023.25"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "13059986.23",
+        "valorAnulado": "117880.57",
+        "valorLiquidado": "17067975.06",
+        "valorPago": "15329406.55",
+        "valorRetido": "1835023.25"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 6,
+      "competencia": "2025-06",
+      "data_posicao": "2025-06-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 568,
+      "registros_silver": 568,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "9a07c52103a21611f7fba4fd3a142f234f5046091e482daddabe991d15d682a7",
+      "bytes_bronze": 318033,
+      "bytes_silver": 51223,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-06.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "22782426.14",
+        "valorAnulado": "2121409.45",
+        "valorLiquidado": "16570009.58",
+        "valorPago": "17446235.27",
+        "valorRetido": "1843322.11"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "22782426.14",
+        "valorAnulado": "2121409.45",
+        "valorLiquidado": "16570009.58",
+        "valorPago": "17446235.27",
+        "valorRetido": "1843322.11"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 7,
+      "competencia": "2025-07",
+      "data_posicao": "2025-07-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 679,
+      "registros_silver": 679,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "8276c16b27a59c10f4189c537635988a01acda7ddc78947439618f23f165349d",
+      "bytes_bronze": 381692,
+      "bytes_silver": 57634,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-07.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "11908888.15",
+        "valorAnulado": "2619602.30",
+        "valorLiquidado": "17203609.52",
+        "valorPago": "17442812.95",
+        "valorRetido": "1817353.35"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "11908888.15",
+        "valorAnulado": "2619602.30",
+        "valorLiquidado": "17203609.52",
+        "valorPago": "17442812.95",
+        "valorRetido": "1817353.35"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 8,
+      "competencia": "2025-08",
+      "data_posicao": "2025-08-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 721,
+      "registros_silver": 721,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3b5db7c51b7cab8e9f8977ed412c2a6d556cd4aff761f0ad1d259cefaf5e6967",
+      "bytes_bronze": 405730,
+      "bytes_silver": 59065,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-08.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "16861991.86",
+        "valorAnulado": "988660.36",
+        "valorLiquidado": "13038046.42",
+        "valorPago": "12643155.04",
+        "valorRetido": "1750151.99"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "16861991.86",
+        "valorAnulado": "988660.36",
+        "valorLiquidado": "13038046.42",
+        "valorPago": "12643155.04",
+        "valorRetido": "1750151.99"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 9,
+      "competencia": "2025-09",
+      "data_posicao": "2025-09-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 757,
+      "registros_silver": 757,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "557fdbbb29cc99b6a540c04f67fb45f011dbea40263e5167f2b0ee97521318de",
+      "bytes_bronze": 427460,
+      "bytes_silver": 62471,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-09.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "12204822.87",
+        "valorAnulado": "701336.09",
+        "valorLiquidado": "15948086.58",
+        "valorPago": "17359897.75",
+        "valorRetido": "1909024.56"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "12204822.87",
+        "valorAnulado": "701336.09",
+        "valorLiquidado": "15948086.58",
+        "valorPago": "17359897.75",
+        "valorRetido": "1909024.56"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 10,
+      "competencia": "2025-10",
+      "data_posicao": "2025-10-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 776,
+      "registros_silver": 776,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "c32398da142b894aaabec47e61aa95fda9c500d046ff7296237b130581ac34e5",
+      "bytes_bronze": 438237,
+      "bytes_silver": 64303,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-10.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "17063639.01",
+        "valorAnulado": "702086.25",
+        "valorLiquidado": "18572298.49",
+        "valorPago": "17722628.62",
+        "valorRetido": "1880479.30"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "17063639.01",
+        "valorAnulado": "702086.25",
+        "valorLiquidado": "18572298.49",
+        "valorPago": "17722628.62",
+        "valorRetido": "1880479.30"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 11,
+      "competencia": "2025-11",
+      "data_posicao": "2025-11-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 686,
+      "registros_silver": 686,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "49b70a9a5233b57b0a74b00b1e2b029405c899535a0ddde643e814d87765776e",
+      "bytes_bronze": 385958,
+      "bytes_silver": 58658,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-11.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "11806089.34",
+        "valorAnulado": "988528.78",
+        "valorLiquidado": "15652624.72",
+        "valorPago": "16228866.87",
+        "valorRetido": "2069683.98"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "11806089.34",
+        "valorAnulado": "988528.78",
+        "valorLiquidado": "15652624.72",
+        "valorPago": "16228866.87",
+        "valorRetido": "2069683.98"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2025,
+      "mes": 12,
+      "competencia": "2025-12",
+      "data_posicao": "2025-12-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 751,
+      "registros_silver": 751,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "965c58d8b93c43eff09294da9b2aaba9235df3ebd7b9c47980cb361281db58c5",
+      "bytes_bronze": 424229,
+      "bytes_silver": 64630,
+      "arquivo_silver": "data/silver/carambei/despesas/2025/2025-12.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "13498870.46",
+        "valorAnulado": "8337328.24",
+        "valorLiquidado": "23472994.02",
+        "valorPago": "23236658.18",
+        "valorRetido": "2980571.04"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "13498870.46",
+        "valorAnulado": "8337328.24",
+        "valorLiquidado": "23472994.02",
+        "valorPago": "23236658.18",
+        "valorRetido": "2980571.04"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 1,
+      "competencia": "2026-01",
+      "data_posicao": "2026-01-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 359,
+      "registros_silver": 359,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "1e4fb04e265b2a82eec2bacabdc638028c824fe11a9f4e73e851aa2da6b6e075",
+      "bytes_bronze": 200420,
+      "bytes_silver": 35821,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-01.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "19797304.54",
+        "valorAnulado": "4468.80",
+        "valorLiquidado": "9627873.32",
+        "valorPago": "7778620.87",
+        "valorRetido": "1690473.31"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "19797304.54",
+        "valorAnulado": "4468.80",
+        "valorLiquidado": "9627873.32",
+        "valorPago": "7778620.87",
+        "valorRetido": "1690473.31"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 2,
+      "competencia": "2026-02",
+      "data_posicao": "2026-02-28",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 584,
+      "registros_silver": 584,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3edf335ba2dca7f60d1749a376f874095b8afe797236a83a6297e278fddc23e6",
+      "bytes_bronze": 326419,
+      "bytes_silver": 52368,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-02.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "28532048.84",
+        "valorAnulado": "35314.00",
+        "valorLiquidado": "14659627.90",
+        "valorPago": "14350905.31",
+        "valorRetido": "1819595.20"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "28532048.84",
+        "valorAnulado": "35314.00",
+        "valorLiquidado": "14659627.90",
+        "valorPago": "14350905.31",
+        "valorRetido": "1819595.20"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 3,
+      "competencia": "2026-03",
+      "data_posicao": "2026-03-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 735,
+      "registros_silver": 735,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "4e6d2b0cc30a636e484731e707d5bbb62faa0ea72c432691decade578e240164",
+      "bytes_bronze": 412467,
+      "bytes_silver": 61289,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-03.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "32828662.33",
+        "valorAnulado": "1388675.17",
+        "valorLiquidado": "15386799.29",
+        "valorPago": "14324209.70",
+        "valorRetido": "1957543.54"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "32828662.33",
+        "valorAnulado": "1388675.17",
+        "valorLiquidado": "15386799.29",
+        "valorPago": "14324209.70",
+        "valorRetido": "1957543.54"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 4,
+      "competencia": "2026-04",
+      "data_posicao": "2026-04-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 666,
+      "registros_silver": 666,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "5a03a55fb2ff615c292bfcbc4fc63646a9c8d8c3a8357e4ce7d5faff3fe5df49",
+      "bytes_bronze": 372896,
+      "bytes_silver": 57357,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-04.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "14303016.53",
+        "valorAnulado": "3489.40",
+        "valorLiquidado": "18531049.85",
+        "valorPago": "18485435.79",
+        "valorRetido": "1936191.81"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "14303016.53",
+        "valorAnulado": "3489.40",
+        "valorLiquidado": "18531049.85",
+        "valorPago": "18485435.79",
+        "valorRetido": "1936191.81"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 5,
+      "competencia": "2026-05",
+      "data_posicao": "2026-05-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 600,
+      "registros_silver": 600,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "b3132e1c0acbe7a21922c077cbb6a06dbd4b990b62b0ddd96127449fa391dcae",
+      "bytes_bronze": 336571,
+      "bytes_silver": 53159,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-05.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "6824442.96",
+        "valorAnulado": "4611297.20",
+        "valorLiquidado": "16106945.28",
+        "valorPago": "14353746.87",
+        "valorRetido": "1978999.84"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "6824442.96",
+        "valorAnulado": "4611297.20",
+        "valorLiquidado": "16106945.28",
+        "valorPago": "14353746.87",
+        "valorRetido": "1978999.84"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 6,
+      "competencia": "2026-06",
+      "data_posicao": "2026-06-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 748,
+      "registros_silver": 748,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "39dd7197af22d751b7c7f9933f9fe4ca7abdb703142524033858d43c1d709d72",
+      "bytes_bronze": 418823,
+      "bytes_silver": 62437,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-06.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "30105183.20",
+        "valorAnulado": "1207413.56",
+        "valorLiquidado": "20308644.33",
+        "valorPago": "20353808.41",
+        "valorRetido": "2035619.66"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "30105183.20",
+        "valorAnulado": "1207413.56",
+        "valorLiquidado": "20308644.33",
+        "valorPago": "20353808.41",
+        "valorRetido": "2035619.66"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 7,
+      "competencia": "2026-07",
+      "data_posicao": "2026-07-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 704,
+      "registros_silver": 704,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "64c636fa38bfa1bba80b9ffc7500ff671cac027b01331a9a2c2133781fc4d921",
+      "bytes_bronze": 394681,
+      "bytes_silver": 59782,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-07.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "15761345.09",
+        "valorAnulado": "55567.95",
+        "valorLiquidado": "14940636.13",
+        "valorPago": "16919476.61",
+        "valorRetido": "2003429.41"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "15761345.09",
+        "valorAnulado": "55567.95",
+        "valorLiquidado": "14940636.13",
+        "valorPago": "16919476.61",
+        "valorRetido": "2003429.41"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 8,
+      "competencia": "2026-08",
+      "data_posicao": "2026-08-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 705,
+      "registros_silver": 705,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "b721d1e591be1535353f16929162134ad16711980887a48d8766137cb85019c9",
+      "bytes_bronze": 393990,
+      "bytes_silver": 60141,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-08.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "14098262.46",
+        "valorAnulado": "766634.22",
+        "valorLiquidado": "14832111.09",
+        "valorPago": "14184774.21",
+        "valorRetido": "1941114.35"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "14098262.46",
+        "valorAnulado": "766634.22",
+        "valorLiquidado": "14832111.09",
+        "valorPago": "14184774.21",
+        "valorRetido": "1941114.35"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 9,
+      "competencia": "2026-09",
+      "data_posicao": "2026-09-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 731,
+      "registros_silver": 731,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "df210b942fcb6b378e8a34fddd1ecbdddd3d2c7b350c5f1f14bbfdb979761a75",
+      "bytes_bronze": 408806,
+      "bytes_silver": 61210,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-09.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "15930717.26",
+        "valorAnulado": "748687.49",
+        "valorLiquidado": "15416346.49",
+        "valorPago": "14202596.08",
+        "valorRetido": "1979443.31"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "15930717.26",
+        "valorAnulado": "748687.49",
+        "valorLiquidado": "15416346.49",
+        "valorPago": "14202596.08",
+        "valorRetido": "1979443.31"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 10,
+      "competencia": "2026-10",
+      "data_posicao": "2026-10-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 773,
+      "registros_silver": 773,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "40418060829b3a0acf21bb6d15ec1e0bda2301d3a5b04cbf69c5eaaacca29fd2",
+      "bytes_bronze": 433304,
+      "bytes_silver": 64794,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-10.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "8538055.74",
+        "valorAnulado": "2504742.12",
+        "valorLiquidado": "16317007.11",
+        "valorPago": "16914728.65",
+        "valorRetido": "2020788.11"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "8538055.74",
+        "valorAnulado": "2504742.12",
+        "valorLiquidado": "16317007.11",
+        "valorPago": "16914728.65",
+        "valorRetido": "2020788.11"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 11,
+      "competencia": "2026-11",
+      "data_posicao": "2026-11-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 650,
+      "registros_silver": 650,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "379cd192ad0fec8ed8e69d61350d995b82e125c4c92806d746487a4f5186ef05",
+      "bytes_bronze": 363987,
+      "bytes_silver": 56304,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-11.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "12159371.43",
+        "valorAnulado": "1697663.92",
+        "valorLiquidado": "17495817.76",
+        "valorPago": "14634518.94",
+        "valorRetido": "2222558.87"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "12159371.43",
+        "valorAnulado": "1697663.92",
+        "valorLiquidado": "17495817.76",
+        "valorPago": "14634518.94",
+        "valorRetido": "2222558.87"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesas",
+      "exercicio": 2026,
+      "mes": 12,
+      "competencia": "2026-12",
+      "data_posicao": "2026-12-02",
+      "periodo_completo": false,
+      "granularidade": "movimentacao",
+      "registros_bronze": 0,
+      "registros_silver": 0,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": true,
+      "nulos_monetarios": {},
+      "hash_origem": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes_bronze": 495,
+      "bytes_silver": 6194,
+      "arquivo_silver": "data/silver/carambei/despesas/2026/2026-12.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "0.00",
+        "valorAnulado": "0.00",
+        "valorLiquidado": "0.00",
+        "valorPago": "0.00",
+        "valorRetido": "0.00"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "0.00",
+        "valorAnulado": "0.00",
+        "valorLiquidado": "0.00",
+        "valorPago": "0.00",
+        "valorRetido": "0.00"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 1,
+      "competencia": "2025-01",
+      "data_posicao": "2025-01-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 71,
+      "registros_silver": 71,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a56148d33b7eed709bc6a7baf472d9697ec656319f9a5972acdc16bf090612e3",
+      "bytes_bronze": 13557,
+      "bytes_silver": 12619,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-01.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "16110159.21"
+      },
+      "totais_silver": {
+        "valorArrecadado": "16110159.21"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 2,
+      "competencia": "2025-02",
+      "data_posicao": "2025-02-28",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 64,
+      "registros_silver": 64,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ecdc885f3c9b216db39e9a080c24ce9be6a0af361be01aeece367d533c676abb",
+      "bytes_bronze": 12346,
+      "bytes_silver": 12331,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-02.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14050042.46"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14050042.46"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 3,
+      "competencia": "2025-03",
+      "data_posicao": "2025-03-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 69,
+      "registros_silver": 69,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "1bd68068ccb74d3ed4ac0ac54a9f42ec7ec214d699b05d3d5d8bdca61903767c",
+      "bytes_bronze": 13409,
+      "bytes_silver": 12606,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-03.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "12868534.02"
+      },
+      "totais_silver": {
+        "valorArrecadado": "12868534.02"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 4,
+      "competencia": "2025-04",
+      "data_posicao": "2025-04-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 74,
+      "registros_silver": 74,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "2ea414d7c7642638d357c40268346edf87364ae68d08f88851ba15fbd6badf60",
+      "bytes_bronze": 14146,
+      "bytes_silver": 12978,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-04.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14457656.02"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14457656.02"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 5,
+      "competencia": "2025-05",
+      "data_posicao": "2025-05-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 76,
+      "registros_silver": 76,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "fa72ed3f076981ffc997e005febac07cef467f2400cda5fabd9cd4d0da4d0272",
+      "bytes_bronze": 14319,
+      "bytes_silver": 12911,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-05.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14421325.41"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14421325.41"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 6,
+      "competencia": "2025-06",
+      "data_posicao": "2025-06-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 77,
+      "registros_silver": 77,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "6427686646aedbb2332d91e87b70f77bcf2fdf6c988e2e8aff1fd2f995b3649b",
+      "bytes_bronze": 14580,
+      "bytes_silver": 13028,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-06.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "15950619.71"
+      },
+      "totais_silver": {
+        "valorArrecadado": "15950619.71"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 7,
+      "competencia": "2025-07",
+      "data_posicao": "2025-07-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 78,
+      "registros_silver": 78,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "511ff28a20adee61f0abb9646f17594c6caf96634c92a09dd1e774a2ccfd0068",
+      "bytes_bronze": 14836,
+      "bytes_silver": 13081,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-07.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "15405624.95"
+      },
+      "totais_silver": {
+        "valorArrecadado": "15405624.95"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 8,
+      "competencia": "2025-08",
+      "data_posicao": "2025-08-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 75,
+      "registros_silver": 75,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "2683c5baaf92940ed45facc49dd68e276c245b81e8c9a01ba97a38b8c3ed2b8d",
+      "bytes_bronze": 14085,
+      "bytes_silver": 12783,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-08.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "12457150.26"
+      },
+      "totais_silver": {
+        "valorArrecadado": "12457150.26"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 9,
+      "competencia": "2025-09",
+      "data_posicao": "2025-09-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 86,
+      "registros_silver": 86,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "561006b22027cb47642a20e835d38a463563fc05b52e775638ed4f672217649b",
+      "bytes_bronze": 16305,
+      "bytes_silver": 13481,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-09.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "15950886.67"
+      },
+      "totais_silver": {
+        "valorArrecadado": "15950886.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 10,
+      "competencia": "2025-10",
+      "data_posicao": "2025-10-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 83,
+      "registros_silver": 83,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a4ea2ce4a89f14dcc27d92a876bfe3aa42b1e2a312bdb3b381ff253b00dff1e2",
+      "bytes_bronze": 15765,
+      "bytes_silver": 13391,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-10.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14718199.60"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14718199.60"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 11,
+      "competencia": "2025-11",
+      "data_posicao": "2025-11-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 77,
+      "registros_silver": 77,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "23ce72706e36056724c1c6fc677f0af1c30373a33342c2b244e100a920682e60",
+      "bytes_bronze": 14620,
+      "bytes_silver": 12993,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-11.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "13679138.70"
+      },
+      "totais_silver": {
+        "valorArrecadado": "13679138.70"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2025,
+      "mes": 12,
+      "competencia": "2025-12",
+      "data_posicao": "2025-12-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 85,
+      "registros_silver": 85,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "4a81806d89dff5a89920aa613d9e7a1f4c4f5d211b39670c0a6f51e340ee4d2b",
+      "bytes_bronze": 16081,
+      "bytes_silver": 13439,
+      "arquivo_silver": "data/silver/carambei/receitas/2025/2025-12.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "23251527.58"
+      },
+      "totais_silver": {
+        "valorArrecadado": "23251527.58"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 1,
+      "competencia": "2026-01",
+      "data_posicao": "2026-01-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 77,
+      "registros_silver": 77,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7091307db9630b8bd8dc28e544062b5125db57887f14592c852110e144a85eab",
+      "bytes_bronze": 14669,
+      "bytes_silver": 12978,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-01.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "16969924.96"
+      },
+      "totais_silver": {
+        "valorArrecadado": "16969924.96"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 2,
+      "competencia": "2026-02",
+      "data_posicao": "2026-02-28",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 77,
+      "registros_silver": 77,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ffb3faf8b7fbb4dcf0df79fb385c4d61665f86c03648209c86edb92db54a52f7",
+      "bytes_bronze": 14549,
+      "bytes_silver": 13002,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-02.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14038787.38"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14038787.38"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 3,
+      "competencia": "2026-03",
+      "data_posicao": "2026-03-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 76,
+      "registros_silver": 76,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ba33bdc32716e327f15e95d727c8f7e8150110803da94fa5e6af726b682333ae",
+      "bytes_bronze": 14364,
+      "bytes_silver": 12834,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-03.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14116934.81"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14116934.81"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 4,
+      "competencia": "2026-04",
+      "data_posicao": "2026-04-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 81,
+      "registros_silver": 81,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "bd5d2fcd85d654660cc8f08da3d7d1ea2267bff4f05d1b8c35c73ff4f6b8a394",
+      "bytes_bronze": 15345,
+      "bytes_silver": 13137,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-04.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14345461.99"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14345461.99"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 5,
+      "competencia": "2026-05",
+      "data_posicao": "2026-05-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 77,
+      "registros_silver": 77,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "e2b2feb4adbdcbc8bedf21eab481f0bcd144b8751f151599060d9a1cbc2fa7ff",
+      "bytes_bronze": 14466,
+      "bytes_silver": 12895,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-05.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "14115139.32"
+      },
+      "totais_silver": {
+        "valorArrecadado": "14115139.32"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 6,
+      "competencia": "2026-06",
+      "data_posicao": "2026-06-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 87,
+      "registros_silver": 87,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ff5c0277635ad5c1a01b60d8d9ca67706445eee39a26b3b81a26e6e424078d32",
+      "bytes_bronze": 16694,
+      "bytes_silver": 13457,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-06.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "23585643.49"
+      },
+      "totais_silver": {
+        "valorArrecadado": "23585643.49"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 7,
+      "competencia": "2026-07",
+      "data_posicao": "2026-07-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 87,
+      "registros_silver": 87,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "8fbe3ca2b34ac5db3dacf28bf2dc4467cf6367b926462ba6a3c5dbcb514dc884",
+      "bytes_bronze": 16418,
+      "bytes_silver": 13509,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-07.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "17407587.54"
+      },
+      "totais_silver": {
+        "valorArrecadado": "17407587.54"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 8,
+      "competencia": "2026-08",
+      "data_posicao": "2026-08-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 80,
+      "registros_silver": 80,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a58c09adf92f5b04f8068619dd4e858fb6cf03bdc78765b3fe9b24dbc528f432",
+      "bytes_bronze": 15125,
+      "bytes_silver": 13039,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-08.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "13830114.82"
+      },
+      "totais_silver": {
+        "valorArrecadado": "13830114.82"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 9,
+      "competencia": "2026-09",
+      "data_posicao": "2026-09-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 84,
+      "registros_silver": 84,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "46d71bfeded5d74e669e00d26709506c3291013a880ca7feb5c97e72267d81c5",
+      "bytes_bronze": 16114,
+      "bytes_silver": 13317,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-09.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "17101631.91"
+      },
+      "totais_silver": {
+        "valorArrecadado": "17101631.91"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 10,
+      "competencia": "2026-10",
+      "data_posicao": "2026-10-31",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 78,
+      "registros_silver": 78,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "fd079677f74164c993455cb83cd282f6ad8c33775adfcefeb466b415117a15ea",
+      "bytes_bronze": 14847,
+      "bytes_silver": 12909,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-10.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "13439184.01"
+      },
+      "totais_silver": {
+        "valorArrecadado": "13439184.01"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 11,
+      "competencia": "2026-11",
+      "data_posicao": "2026-11-30",
+      "periodo_completo": true,
+      "granularidade": "movimentacao",
+      "registros_bronze": 75,
+      "registros_silver": 75,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "69e1d8629295b80e98f4d0b9fb9753e1125c5f535c014febeac2e31aac93c3df",
+      "bytes_bronze": 14129,
+      "bytes_silver": 12737,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-11.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "19732027.93"
+      },
+      "totais_silver": {
+        "valorArrecadado": "19732027.93"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitas",
+      "exercicio": 2026,
+      "mes": 12,
+      "competencia": "2026-12",
+      "data_posicao": "2026-12-02",
+      "periodo_completo": false,
+      "granularidade": "movimentacao",
+      "registros_bronze": 0,
+      "registros_silver": 0,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": true,
+      "nulos_monetarios": {},
+      "hash_origem": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes_bronze": 495,
+      "bytes_silver": 4046,
+      "arquivo_silver": "data/silver/carambei/receitas/2026/2026-12.parquet",
+      "totais_bronze": {
+        "valorArrecadado": "0.00"
+      },
+      "totais_silver": {
+        "valorArrecadado": "0.00"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 1,
+      "competencia": "2025-01",
+      "data_posicao": "2025-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "91d652a363a45c603f93b589f553b15a084ff71e2ed46a439ed3186fb5688351",
+      "bytes_bronze": 467493,
+      "bytes_silver": 60228,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-01.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "3658105.83",
+        "valorPagar": "18358175.99",
+        "valorPago": "39946022.38",
+        "valorPagoNaoProcessado": "3291123.02",
+        "valorPagoProcessado": "746014.52",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "3658105.83",
+        "valorPagar": "18358175.99",
+        "valorPago": "39946022.38",
+        "valorPagoNaoProcessado": "3291123.02",
+        "valorPagoProcessado": "746014.52",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 2,
+      "competencia": "2025-02",
+      "data_posicao": "2025-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "22f1cffdb97ba872c64d2fb2b87bc05e7e7494914ebf792e5c2e83ee6fc92096",
+      "bytes_bronze": 468786,
+      "bytes_silver": 61132,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-02.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "6647873.65",
+        "valorPagar": "14949322.59",
+        "valorPago": "43354875.78",
+        "valorPagoNaoProcessado": "6515770.59",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "6647873.65",
+        "valorPagar": "14949322.59",
+        "valorPago": "43354875.78",
+        "valorPagoNaoProcessado": "6515770.59",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 3,
+      "competencia": "2025-03",
+      "data_posicao": "2025-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "e680cef51ad7b39ffdd04f772721493b145813c81bb5ffe8b7b8e0306250440b",
+      "bytes_bronze": 469352,
+      "bytes_silver": 61257,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-03.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "9189974.08",
+        "valorPagar": "12282084.51",
+        "valorPago": "46022113.86",
+        "valorPagoNaoProcessado": "9183008.67",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "9189974.08",
+        "valorPagar": "12282084.51",
+        "valorPago": "46022113.86",
+        "valorPagoNaoProcessado": "9183008.67",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 4,
+      "competencia": "2025-04",
+      "data_posicao": "2025-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "dc54f4545cbba02df06dc94e3a9b9c54c4f4e99b822ee14829e55a89ff9ae18a",
+      "bytes_bronze": 469657,
+      "bytes_silver": 62341,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-04.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "10586501.56",
+        "valorPagar": "11158573.61",
+        "valorPago": "47145624.76",
+        "valorPagoNaoProcessado": "10306519.57",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "0.00",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "10586501.56",
+        "valorPagar": "11158573.61",
+        "valorPago": "47145624.76",
+        "valorPagoNaoProcessado": "10306519.57",
+        "valorPagoProcessado": "930220.35",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 5,
+      "competencia": "2025-05",
+      "data_posicao": "2025-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "9af0f4739940334bbc90b3aba8e2f5d9ee569067666906675d5e093d0ba499a1",
+      "bytes_bronze": 469862,
+      "bytes_silver": 61552,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-05.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "54768.80",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "12447920.22",
+        "valorPagar": "9190349.81",
+        "valorPago": "49059079.76",
+        "valorPagoNaoProcessado": "12219471.45",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "54768.80",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "12447920.22",
+        "valorPagar": "9190349.81",
+        "valorPago": "49059079.76",
+        "valorPagoNaoProcessado": "12219471.45",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 6,
+      "competencia": "2025-06",
+      "data_posicao": "2025-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "1612a8ff8868730dcec55a623e1fbf3c05ab10e3ecf50303794aa2862dd2b95b",
+      "bytes_bronze": 469953,
+      "bytes_silver": 62453,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-06.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "92486.09",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "13047435.62",
+        "valorPagar": "8516400.80",
+        "valorPago": "49695311.48",
+        "valorPagoNaoProcessado": "12855703.17",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "92486.09",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "13047435.62",
+        "valorPagar": "8516400.80",
+        "valorPago": "49695311.48",
+        "valorPagoNaoProcessado": "12855703.17",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 7,
+      "competencia": "2025-07",
+      "data_posicao": "2025-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "b1cc64031aeeb54d157a033ff619188d9ec2d22a9c127155ddd26af379f6bf1a",
+      "bytes_bronze": 470067,
+      "bytes_silver": 61692,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-07.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "92486.09",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "14131409.81",
+        "valorPagar": "7823581.70",
+        "valorPago": "50388130.58",
+        "valorPagoNaoProcessado": "13548522.27",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "92486.09",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "14131409.81",
+        "valorPagar": "7823581.70",
+        "valorPago": "50388130.58",
+        "valorPagoNaoProcessado": "13548522.27",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 8,
+      "competencia": "2025-08",
+      "data_posicao": "2025-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "939fe67904da22948829cf0d9bb2a5293615378b475d3316a79dc7bfe0e286ff",
+      "bytes_bronze": 470098,
+      "bytes_silver": 61594,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-08.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "103405.61",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "14893116.31",
+        "valorPagar": "6641347.09",
+        "valorPago": "51559445.67",
+        "valorPagoNaoProcessado": "14719837.36",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "103405.61",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "14893116.31",
+        "valorPagar": "6641347.09",
+        "valorPago": "51559445.67",
+        "valorPagoNaoProcessado": "14719837.36",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 9,
+      "competencia": "2025-09",
+      "data_posicao": "2025-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "6f3d9610c847e18fb7cfe5a9fa7a2a92069c3efd908bc4b479f68889adac428a",
+      "bytes_bronze": 470220,
+      "bytes_silver": 61492,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-09.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "371618.84",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "15775370.32",
+        "valorPagar": "5330075.43",
+        "valorPago": "52602504.10",
+        "valorPagoNaoProcessado": "15762895.79",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "371618.84",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "15775370.32",
+        "valorPagar": "5330075.43",
+        "valorPago": "52602504.10",
+        "valorPagoNaoProcessado": "15762895.79",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 10,
+      "competencia": "2025-10",
+      "data_posicao": "2025-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "6994803c5df7895ba3fc6ac6e3167a456e80261d50bf5a07506671723acd414b",
+      "bytes_bronze": 470234,
+      "bytes_silver": 61697,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-10.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "391551.01",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16386307.04",
+        "valorPagar": "4730079.14",
+        "valorPago": "53182568.22",
+        "valorPagoNaoProcessado": "16342959.91",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "391551.01",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16386307.04",
+        "valorPagar": "4730079.14",
+        "valorPago": "53182568.22",
+        "valorPagoNaoProcessado": "16342959.91",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 11,
+      "competencia": "2025-11",
+      "data_posicao": "2025-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "e3deab8c0d54fe3db8561b05beb4c8a39b6bf110f1a83a692108aaec28c7fde2",
+      "bytes_bronze": 470261,
+      "bytes_silver": 61375,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-11.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "509784.07",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16752253.80",
+        "valorPagar": "4454151.76",
+        "valorPago": "53340262.54",
+        "valorPagoNaoProcessado": "16500654.23",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "509784.07",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16752253.80",
+        "valorPagar": "4454151.76",
+        "valorPago": "53340262.54",
+        "valorPagoNaoProcessado": "16500654.23",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "0.00",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2025,
+      "mes": 12,
+      "competencia": "2025-12",
+      "data_posicao": "2025-12-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 585,
+      "registros_silver": 585,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "61112f20a4fe1a91dc8c22c10d1bfc83b1ada0266e2819a8be720b101f7bd97d",
+      "bytes_bronze": 471046,
+      "bytes_silver": 61868,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2025/2025-12.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "3610053.15",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16826872.32",
+        "valorPagar": "728977.05",
+        "valorPago": "53657535.91",
+        "valorPagoNaoProcessado": "16817927.60",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "307632.26",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "58304198.37",
+        "valorNaoProcessadoCancelado": "3610053.15",
+        "valorNaoProcessadoInscrito": "21156949.29",
+        "valorNaoProcessadoLiquidado": "16826872.32",
+        "valorPagar": "728977.05",
+        "valorPago": "53657535.91",
+        "valorPagoNaoProcessado": "16817927.60",
+        "valorPagoProcessado": "930723.47",
+        "valorProcessadoCancelado": "307632.26",
+        "valorProcessadoInscrito": "1238364.24"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 1,
+      "competencia": "2026-01",
+      "data_posicao": "2026-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "16627c2a72d0d4b6b6893ad8cf440d4c038c3503f4c358451334436fbd4ca197",
+      "bytes_bronze": 358765,
+      "bytes_silver": 49074,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-01.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "132427.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "2399613.24",
+        "valorPagar": "8467946.65",
+        "valorPago": "18173216.62",
+        "valorPagoNaoProcessado": "1828009.49",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "132427.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "2399613.24",
+        "valorPagar": "8467946.65",
+        "valorPago": "18173216.62",
+        "valorPagoNaoProcessado": "1828009.49",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 2,
+      "competencia": "2026-02",
+      "data_posicao": "2026-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "cc9ba32f9d069a6767cea7b5a10b18a555c635b49ffa295c95040259c5d5bf1d",
+      "bytes_bronze": 359675,
+      "bytes_silver": 49734,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-02.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "146727.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "4527215.42",
+        "valorPagar": "6047436.50",
+        "valorPago": "20579426.77",
+        "valorPagoNaoProcessado": "4234219.64",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "146727.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "4527215.42",
+        "valorPagar": "6047436.50",
+        "valorPago": "20579426.77",
+        "valorPagoNaoProcessado": "4234219.64",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 3,
+      "competencia": "2026-03",
+      "data_posicao": "2026-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "9092a5159d4a8856178e4ab3a06fca2d04ace176fa0d4f6027f4bd43e4a4ac23",
+      "bytes_bronze": 360140,
+      "bytes_silver": 50280,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-03.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "146727.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "5776376.23",
+        "valorPagar": "4719211.58",
+        "valorPago": "21907651.69",
+        "valorPagoNaoProcessado": "5562444.56",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "146727.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "5776376.23",
+        "valorPagar": "4719211.58",
+        "valorPago": "21907651.69",
+        "valorPagoNaoProcessado": "5562444.56",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 4,
+      "competencia": "2026-04",
+      "data_posicao": "2026-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "43331b901383151e8de8ad94b77e7edcc35e340cb03841cd367655e61c4ac598",
+      "bytes_bronze": 360344,
+      "bytes_silver": 50089,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-04.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "6297580.20",
+        "valorPagar": "3932398.81",
+        "valorPago": "22599229.46",
+        "valorPagoNaoProcessado": "6254022.33",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "6297580.20",
+        "valorPagar": "3932398.81",
+        "valorPago": "22599229.46",
+        "valorPagoNaoProcessado": "6254022.33",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 5,
+      "competencia": "2026-05",
+      "data_posicao": "2026-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "42873de9d29c4218925ea1400f759d4a8411f2390adddbd96e5713cefab3b58c",
+      "bytes_bronze": 360481,
+      "bytes_silver": 50012,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-05.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "6639831.05",
+        "valorPagar": "3605169.25",
+        "valorPago": "22926459.02",
+        "valorPagoNaoProcessado": "6581251.89",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "6639831.05",
+        "valorPagar": "3605169.25",
+        "valorPago": "22926459.02",
+        "valorPagoNaoProcessado": "6581251.89",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 6,
+      "competencia": "2026-06",
+      "data_posicao": "2026-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "4cedcff7df1d81b749ede2c426a332aec8cd5ec7a23fcb6275587c745da3ef11",
+      "bytes_bronze": 360580,
+      "bytes_silver": 50839,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-06.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7411640.39",
+        "valorPagar": "2844086.68",
+        "valorPago": "23687541.59",
+        "valorPagoNaoProcessado": "7342334.46",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7411640.39",
+        "valorPagar": "2844086.68",
+        "valorPago": "23687541.59",
+        "valorPagoNaoProcessado": "7342334.46",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 7,
+      "competencia": "2026-07",
+      "data_posicao": "2026-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "b70a1f085afc3b31aa1691ef7530a6abfa9f4ea5e2e6599b2af1244d84a17759",
+      "bytes_bronze": 360621,
+      "bytes_silver": 49994,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-07.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7576421.24",
+        "valorPagar": "2711745.11",
+        "valorPago": "23819883.16",
+        "valorPagoNaoProcessado": "7474676.03",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7576421.24",
+        "valorPagar": "2711745.11",
+        "valorPago": "23819883.16",
+        "valorPagoNaoProcessado": "7474676.03",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 8,
+      "competencia": "2026-08",
+      "data_posicao": "2026-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "dab03566db43f12a9a2fefb3598d53af0b286d360f7c118fcce4419c38e6739e",
+      "bytes_bronze": 360651,
+      "bytes_silver": 50316,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-08.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7870910.23",
+        "valorPagar": "2505182.91",
+        "valorPago": "24026445.36",
+        "valorPagoNaoProcessado": "7681238.23",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "241962.35",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "7870910.23",
+        "valorPagar": "2505182.91",
+        "valorPago": "24026445.36",
+        "valorPagoNaoProcessado": "7681238.23",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 9,
+      "competencia": "2026-09",
+      "data_posicao": "2026-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "c9e8440e2307616070ac2863a5fb481bb576921de2f9c70aba208ca07fd9ad31",
+      "bytes_bronze": 360731,
+      "bytes_silver": 50278,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-09.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "305340.09",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8096080.52",
+        "valorPagar": "2096080.02",
+        "valorPago": "24372170.51",
+        "valorPagoNaoProcessado": "8026963.38",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "305340.09",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8096080.52",
+        "valorPagar": "2096080.02",
+        "valorPago": "24372170.51",
+        "valorPagoNaoProcessado": "8026963.38",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "161.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 10,
+      "competencia": "2026-10",
+      "data_posicao": "2026-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "402a180794708f18b19c549426694c40a653bfa7807fa9b08cb1104e04821f14",
+      "bytes_bronze": 361057,
+      "bytes_silver": 50130,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-10.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1011546.86",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8140971.33",
+        "valorPagar": "1333001.71",
+        "valorPago": "24427842.05",
+        "valorPagoNaoProcessado": "8082634.92",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1011546.86",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8140971.33",
+        "valorPagar": "1333001.71",
+        "valorPago": "24427842.05",
+        "valorPagoNaoProcessado": "8082634.92",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 11,
+      "competencia": "2026-11",
+      "data_posicao": "2026-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a11f835eb972c1c927538fc5e2606813997e4547bcf0b9c33c52faa9fa0b496c",
+      "bytes_bronze": 361090,
+      "bytes_silver": 50778,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-11.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1024290.43",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8207130.23",
+        "valorPagar": "1306840.49",
+        "valorPago": "24441259.70",
+        "valorPagoNaoProcessado": "8096052.57",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1024290.43",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8207130.23",
+        "valorPagar": "1306840.49",
+        "valorPago": "24441259.70",
+        "valorPagoNaoProcessado": "8096052.57",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesaRestos",
+      "exercicio": 2026,
+      "mes": 12,
+      "competencia": "2026-12",
+      "data_posicao": "2026-12-02",
+      "periodo_completo": false,
+      "granularidade": "snapshot",
+      "registros_bronze": 447,
+      "registros_silver": 447,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a11f835eb972c1c927538fc5e2606813997e4547bcf0b9c33c52faa9fa0b496c",
+      "bytes_bronze": 361091,
+      "bytes_silver": 50331,
+      "arquivo_silver": "data/silver/carambei/despesaRestos/2026/2026-12.parquet",
+      "totais_bronze": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1024290.43",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8207130.23",
+        "valorPagar": "1306840.49",
+        "valorPago": "24441259.70",
+        "valorPagoNaoProcessado": "8096052.57",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "totais_silver": {
+        "valorEmpenhado": "26773752.04",
+        "valorNaoProcessadoCancelado": "1024290.43",
+        "valorNaoProcessadoInscrito": "10426050.96",
+        "valorNaoProcessadoLiquidado": "8207130.23",
+        "valorPagar": "1306840.49",
+        "valorPago": "24441259.70",
+        "valorPagoNaoProcessado": "8096052.57",
+        "valorPagoProcessado": "1886308.72",
+        "valorProcessadoCancelado": "1361.42",
+        "valorProcessadoInscrito": "1888802.67"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 1,
+      "competencia": "2025-01",
+      "data_posicao": "2025-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a18e3f54298881c041bb88fd2889e3714b036d3af6ab7a97fada2b8430319ebb",
+      "bytes_bronze": 12161,
+      "bytes_silver": 12052,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-01.parquet",
+      "totais_bronze": {
+        "valorOrcado": "228858946.36"
+      },
+      "totais_silver": {
+        "valorOrcado": "228858946.36"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 2,
+      "competencia": "2025-02",
+      "data_posicao": "2025-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3927f19f4b42896cc9dc142db5e9ede8184d5558898559c14d93da0cae8b4cf2",
+      "bytes_bronze": 12162,
+      "bytes_silver": 12055,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-02.parquet",
+      "totais_bronze": {
+        "valorOrcado": "232666171.31"
+      },
+      "totais_silver": {
+        "valorOrcado": "232666171.31"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 3,
+      "competencia": "2025-03",
+      "data_posicao": "2025-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "e0f889e1d48a826517408c6dd03adc88018e57608b9044ccc3d9311ae545bcf4",
+      "bytes_bronze": 12162,
+      "bytes_silver": 12052,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-03.parquet",
+      "totais_bronze": {
+        "valorOrcado": "238891690.34"
+      },
+      "totais_silver": {
+        "valorOrcado": "238891690.34"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 4,
+      "competencia": "2025-04",
+      "data_posicao": "2025-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3513e10c2ee7f100445219d92928149d2f1f964f9ac74bea78b24ffe68409525",
+      "bytes_bronze": 12162,
+      "bytes_silver": 12058,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-04.parquet",
+      "totais_bronze": {
+        "valorOrcado": "240625836.01"
+      },
+      "totais_silver": {
+        "valorOrcado": "240625836.01"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 5,
+      "competencia": "2025-05",
+      "data_posicao": "2025-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "4d75e68c373094406bef05c6ed7ee1c2be5eed3cc213a6c57b4b6d4f09fa2850",
+      "bytes_bronze": 12163,
+      "bytes_silver": 12059,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-05.parquet",
+      "totais_bronze": {
+        "valorOrcado": "242024442.23"
+      },
+      "totais_silver": {
+        "valorOrcado": "242024442.23"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 6,
+      "competencia": "2025-06",
+      "data_posicao": "2025-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "5240d844ffe112ed9e9c441f606662d5db5ce4b3246dc5ebb7289c5937608079",
+      "bytes_bronze": 12163,
+      "bytes_silver": 12054,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-06.parquet",
+      "totais_bronze": {
+        "valorOrcado": "245664388.41"
+      },
+      "totais_silver": {
+        "valorOrcado": "245664388.41"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 7,
+      "competencia": "2025-07",
+      "data_posicao": "2025-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "a73fa9905ee6b0fd718e236d50ac85b2bc30ea421b6eb00fedb6a8667391e340",
+      "bytes_bronze": 12165,
+      "bytes_silver": 12059,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-07.parquet",
+      "totais_bronze": {
+        "valorOrcado": "252100602.77"
+      },
+      "totais_silver": {
+        "valorOrcado": "252100602.77"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 8,
+      "competencia": "2025-08",
+      "data_posicao": "2025-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "5dd7084cd08dad78a5c42267a9ea7ac6fdad9757c449fa7769792dc042f702dd",
+      "bytes_bronze": 12165,
+      "bytes_silver": 12056,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-08.parquet",
+      "totais_bronze": {
+        "valorOrcado": "253645120.98"
+      },
+      "totais_silver": {
+        "valorOrcado": "253645120.98"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 9,
+      "competencia": "2025-09",
+      "data_posicao": "2025-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "69632d8cfa894f70a6eb4fd6b71d12e3db2d91d760f4f6072bdb737716632ac1",
+      "bytes_bronze": 12190,
+      "bytes_silver": 12070,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-09.parquet",
+      "totais_bronze": {
+        "valorOrcado": "259670701.21"
+      },
+      "totais_silver": {
+        "valorOrcado": "259670701.21"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 10,
+      "competencia": "2025-10",
+      "data_posicao": "2025-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "43e6c093e25a98e54477c8b226aa84a33a762d27a6a52893fbd5c0c6380cc6f1",
+      "bytes_bronze": 12191,
+      "bytes_silver": 12087,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-10.parquet",
+      "totais_bronze": {
+        "valorOrcado": "263292001.69"
+      },
+      "totais_silver": {
+        "valorOrcado": "263292001.69"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 11,
+      "competencia": "2025-11",
+      "data_posicao": "2025-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "9a3b67bf0189d4369d8da27fc6d0ec13a457bce3227924ef8dc51737508dbdee",
+      "bytes_bronze": 12189,
+      "bytes_silver": 12070,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-11.parquet",
+      "totais_bronze": {
+        "valorOrcado": "265238906.69"
+      },
+      "totais_silver": {
+        "valorOrcado": "265238906.69"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2025,
+      "mes": 12,
+      "competencia": "2025-12",
+      "data_posicao": "2025-12-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 51,
+      "registros_silver": 51,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7989444ef597967a410f0be2f6d6961abdff6a8b3e1037be39df9cb54b685c54",
+      "bytes_bronze": 12188,
+      "bytes_silver": 12080,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2025/2025-12.parquet",
+      "totais_bronze": {
+        "valorOrcado": "265913915.54"
+      },
+      "totais_silver": {
+        "valorOrcado": "265913915.54"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 1,
+      "competencia": "2026-01",
+      "data_posicao": "2026-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "374002a8c53befa6432dacdceedb9ad0586475d5f8af8445b95aa4cfa1ec0c04",
+      "bytes_bronze": 12472,
+      "bytes_silver": 12154,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-01.parquet",
+      "totais_bronze": {
+        "valorOrcado": "242800967.62"
+      },
+      "totais_silver": {
+        "valorOrcado": "242800967.62"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 2,
+      "competencia": "2026-02",
+      "data_posicao": "2026-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "06dccc8ef5aec8866015ad0a472cb240a9ec8bce0d75040813984248675010ba",
+      "bytes_bronze": 12475,
+      "bytes_silver": 12157,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-02.parquet",
+      "totais_bronze": {
+        "valorOrcado": "273300782.77"
+      },
+      "totais_silver": {
+        "valorOrcado": "273300782.77"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 3,
+      "competencia": "2026-03",
+      "data_posicao": "2026-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "96c8f5a8725aca0bc2719b2b16d762f51ffaf6300e3e398ba9aac54659afdc5f",
+      "bytes_bronze": 12475,
+      "bytes_silver": 12165,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-03.parquet",
+      "totais_bronze": {
+        "valorOrcado": "280572503.64"
+      },
+      "totais_silver": {
+        "valorOrcado": "280572503.64"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 4,
+      "competencia": "2026-04",
+      "data_posicao": "2026-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "367539b563051987d8163abdccdbc607000813f4c79acbeaf14883dc55617567",
+      "bytes_bronze": 12474,
+      "bytes_silver": 12151,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-04.parquet",
+      "totais_bronze": {
+        "valorOrcado": "284837234.34"
+      },
+      "totais_silver": {
+        "valorOrcado": "284837234.34"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 5,
+      "competencia": "2026-05",
+      "data_posicao": "2026-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "d554284f25bc81d055dbed0167deb64828cee69d0cfff0556e79b4593d4b9fe5",
+      "bytes_bronze": 12474,
+      "bytes_silver": 12163,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-05.parquet",
+      "totais_bronze": {
+        "valorOrcado": "285930505.71"
+      },
+      "totais_silver": {
+        "valorOrcado": "285930505.71"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 6,
+      "competencia": "2026-06",
+      "data_posicao": "2026-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7667a9fbc6ab985ac652768e411b78880e04bdddb8f0af1ee31a772f140e5de8",
+      "bytes_bronze": 12471,
+      "bytes_silver": 12168,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-06.parquet",
+      "totais_bronze": {
+        "valorOrcado": "286109255.71"
+      },
+      "totais_silver": {
+        "valorOrcado": "286109255.71"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 7,
+      "competencia": "2026-07",
+      "data_posicao": "2026-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ac9cccbde3e314d5f2c68f4157df5fdd4f15a201e795d0e505c472becc0cee7b",
+      "bytes_bronze": 12471,
+      "bytes_silver": 12153,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-07.parquet",
+      "totais_bronze": {
+        "valorOrcado": "288604814.69"
+      },
+      "totais_silver": {
+        "valorOrcado": "288604814.69"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 8,
+      "competencia": "2026-08",
+      "data_posicao": "2026-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "c538702501d87800299bd6c8c6b719da88318a9084dc147f8c5bb703e317e3d9",
+      "bytes_bronze": 12471,
+      "bytes_silver": 12168,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-08.parquet",
+      "totais_bronze": {
+        "valorOrcado": "291074734.32"
+      },
+      "totais_silver": {
+        "valorOrcado": "291074734.32"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 9,
+      "competencia": "2026-09",
+      "data_posicao": "2026-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "e6b7aad64183bc711270243e894e14d01b2a4e402041868c95c183c6bd50fd7c",
+      "bytes_bronze": 12472,
+      "bytes_silver": 12162,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-09.parquet",
+      "totais_bronze": {
+        "valorOrcado": "290865786.84"
+      },
+      "totais_silver": {
+        "valorOrcado": "290865786.84"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 10,
+      "competencia": "2026-10",
+      "data_posicao": "2026-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "39002a05a20f447d15aaf907c78f9d983572cedc55130f82adeb4feb970507f6",
+      "bytes_bronze": 12472,
+      "bytes_silver": 12158,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-10.parquet",
+      "totais_bronze": {
+        "valorOrcado": "292607458.70"
+      },
+      "totais_silver": {
+        "valorOrcado": "292607458.70"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 11,
+      "competencia": "2026-11",
+      "data_posicao": "2026-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "faa12305ac6a59eea4eb197a653184b9b4b111472666405122c568d6e5275586",
+      "bytes_bronze": 12473,
+      "bytes_silver": 12159,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-11.parquet",
+      "totais_bronze": {
+        "valorOrcado": "293363376.07"
+      },
+      "totais_silver": {
+        "valorOrcado": "293363376.07"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "despesasOrcadas",
+      "exercicio": 2026,
+      "mes": 12,
+      "competencia": "2026-12",
+      "data_posicao": "2026-12-02",
+      "periodo_completo": false,
+      "granularidade": "snapshot",
+      "registros_bronze": 52,
+      "registros_silver": 52,
+      "duplicatas_preservadas": 0,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "667fd8b6c5ef17ff5319c9f0432f4b9ebe617f04980c13b833b0055b19e93f31",
+      "bytes_bronze": 12474,
+      "bytes_silver": 12159,
+      "arquivo_silver": "data/silver/carambei/despesasOrcadas/2026/2026-12.parquet",
+      "totais_bronze": {
+        "valorOrcado": "293590376.07"
+      },
+      "totais_silver": {
+        "valorOrcado": "293590376.07"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 1,
+      "competencia": "2025-01",
+      "data_posicao": "2025-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 209,
+      "registros_silver": 209,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "37e04a036f9f893c0bc528334d3883b846495d038f77efb07dc4c0aa84898315",
+      "bytes_bronze": 39015,
+      "bytes_silver": 20116,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-01.parquet",
+      "totais_bronze": {
+        "valorOrcado": "275434812.07"
+      },
+      "totais_silver": {
+        "valorOrcado": "275434812.07"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 2,
+      "competencia": "2025-02",
+      "data_posicao": "2025-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 214,
+      "registros_silver": 214,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "16dbe41f0f40076d918e7a60ff8f7f0d8f3bffb072b84aa27ce4041d4d8285b8",
+      "bytes_bronze": 39895,
+      "bytes_silver": 20369,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-02.parquet",
+      "totais_bronze": {
+        "valorOrcado": "276983010.56"
+      },
+      "totais_silver": {
+        "valorOrcado": "276983010.56"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 3,
+      "competencia": "2025-03",
+      "data_posicao": "2025-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 214,
+      "registros_silver": 214,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7df10d56fe9134209876b8c15e59350f6f9dbd12c4b2ef531dea65414e7f9ebe",
+      "bytes_bronze": 39895,
+      "bytes_silver": 20377,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-03.parquet",
+      "totais_bronze": {
+        "valorOrcado": "277455010.56"
+      },
+      "totais_silver": {
+        "valorOrcado": "277455010.56"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 4,
+      "competencia": "2025-04",
+      "data_posicao": "2025-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 214,
+      "registros_silver": 214,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "7df10d56fe9134209876b8c15e59350f6f9dbd12c4b2ef531dea65414e7f9ebe",
+      "bytes_bronze": 39895,
+      "bytes_silver": 20366,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-04.parquet",
+      "totais_bronze": {
+        "valorOrcado": "277455010.56"
+      },
+      "totais_silver": {
+        "valorOrcado": "277455010.56"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 5,
+      "competencia": "2025-05",
+      "data_posicao": "2025-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 216,
+      "registros_silver": 216,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "33c58609e6da9447f386e470bbbc22699ac658698922a7cd184839e687dae5c2",
+      "bytes_bronze": 40252,
+      "bytes_silver": 20481,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-05.parquet",
+      "totais_bronze": {
+        "valorOrcado": "277589549.14"
+      },
+      "totais_silver": {
+        "valorOrcado": "277589549.14"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 6,
+      "competencia": "2025-06",
+      "data_posicao": "2025-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 220,
+      "registros_silver": 220,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "0b28d97a90e1b144bbcefebfd380016aaf388f95d6cc95bcb6a6e030597936ca",
+      "bytes_bronze": 40981,
+      "bytes_silver": 20697,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-06.parquet",
+      "totais_bronze": {
+        "valorOrcado": "279213943.12"
+      },
+      "totais_silver": {
+        "valorOrcado": "279213943.12"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 7,
+      "competencia": "2025-07",
+      "data_posicao": "2025-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 221,
+      "registros_silver": 221,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "cbac773e76b3677213ac5caa4e3d59f38517f07fcaa603fb12e6dcd031753d89",
+      "bytes_bronze": 41153,
+      "bytes_silver": 20773,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-07.parquet",
+      "totais_bronze": {
+        "valorOrcado": "279216002.22"
+      },
+      "totais_silver": {
+        "valorOrcado": "279216002.22"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 8,
+      "competencia": "2025-08",
+      "data_posicao": "2025-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 222,
+      "registros_silver": 222,
+      "duplicatas_preservadas": 11,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "398dc1320a8ee4429831d43289162be9518dd20fd99711e0514efa8d7d1765fa",
+      "bytes_bronze": 41348,
+      "bytes_silver": 20823,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-08.parquet",
+      "totais_bronze": {
+        "valorOrcado": "279730034.31"
+      },
+      "totais_silver": {
+        "valorOrcado": "279730034.31"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 9,
+      "competencia": "2025-09",
+      "data_posicao": "2025-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 226,
+      "registros_silver": 226,
+      "duplicatas_preservadas": 10,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "49956fc88c3f171d1861487f1d4b75a2d2e7398c5e0b1aafb60bea6d03945568",
+      "bytes_bronze": 42163,
+      "bytes_silver": 21087,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-09.parquet",
+      "totais_bronze": {
+        "valorOrcado": "285648114.54"
+      },
+      "totais_silver": {
+        "valorOrcado": "285648114.54"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 10,
+      "competencia": "2025-10",
+      "data_posicao": "2025-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 228,
+      "registros_silver": 228,
+      "duplicatas_preservadas": 10,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "0af5be27f5afbf74223e381462bf5a0e525996f93ad93ab43916721b9bf1a72f",
+      "bytes_bronze": 42546,
+      "bytes_silver": 21172,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-10.parquet",
+      "totais_bronze": {
+        "valorOrcado": "287034415.02"
+      },
+      "totais_silver": {
+        "valorOrcado": "287034415.02"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 11,
+      "competencia": "2025-11",
+      "data_posicao": "2025-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 229,
+      "registros_silver": 229,
+      "duplicatas_preservadas": 10,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "aeb0786d8e4241c5e852e517cbe73b1bf351f304296896460781099786f9aece",
+      "bytes_bronze": 42759,
+      "bytes_silver": 21214,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-11.parquet",
+      "totais_bronze": {
+        "valorOrcado": "287213515.02"
+      },
+      "totais_silver": {
+        "valorOrcado": "287213515.02"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2025,
+      "mes": 12,
+      "competencia": "2025-12",
+      "data_posicao": "2025-12-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 230,
+      "registros_silver": 230,
+      "duplicatas_preservadas": 10,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3538a4b87293198ba79ba22e51915858ae8179d63ba708434f070a5d4ba687e9",
+      "bytes_bronze": 42978,
+      "bytes_silver": 21317,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2025/2025-12.parquet",
+      "totais_bronze": {
+        "valorOrcado": "287708523.87"
+      },
+      "totais_silver": {
+        "valorOrcado": "287708523.87"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 1,
+      "competencia": "2026-01",
+      "data_posicao": "2026-01-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 200,
+      "registros_silver": 200,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ec15eb1031bfb91355440721f14c16f48074c048b927bb285463c9e75eaf3309",
+      "bytes_bronze": 37968,
+      "bytes_silver": 19437,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-01.parquet",
+      "totais_bronze": {
+        "valorOrcado": "298037520.68"
+      },
+      "totais_silver": {
+        "valorOrcado": "298037520.68"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 2,
+      "competencia": "2026-02",
+      "data_posicao": "2026-02-28",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 208,
+      "registros_silver": 208,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "3f0c3f70be01d29157ea528193c1e34beeafc8bcbea1865a4e1eb675c192fcd4",
+      "bytes_bronze": 39624,
+      "bytes_silver": 19906,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-02.parquet",
+      "totais_bronze": {
+        "valorOrcado": "324145277.48"
+      },
+      "totais_silver": {
+        "valorOrcado": "324145277.48"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 3,
+      "competencia": "2026-03",
+      "data_posicao": "2026-03-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 209,
+      "registros_silver": 209,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "8c1c6e6e255783467aa6d90a9488bdb16cc158ad5fbf373f40176a18851ed9bd",
+      "bytes_bronze": 39823,
+      "bytes_silver": 19984,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-03.parquet",
+      "totais_bronze": {
+        "valorOrcado": "325281521.59"
+      },
+      "totais_silver": {
+        "valorOrcado": "325281521.59"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 4,
+      "competencia": "2026-04",
+      "data_posicao": "2026-04-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 216,
+      "registros_silver": 216,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "d71b684bfbc662542d4260d5a9450c387933a6720c321c1e5170c5fc545e5ae4",
+      "bytes_bronze": 41171,
+      "bytes_silver": 20339,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-04.parquet",
+      "totais_bronze": {
+        "valorOrcado": "325566169.81"
+      },
+      "totais_silver": {
+        "valorOrcado": "325566169.81"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 5,
+      "competencia": "2026-05",
+      "data_posicao": "2026-05-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 218,
+      "registros_silver": 218,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "0e139d11c0ffc7c85035b9800f16d20c31ecb43b65abf79e9373a4f2d0b5cbda",
+      "bytes_bronze": 41546,
+      "bytes_silver": 20517,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-05.parquet",
+      "totais_bronze": {
+        "valorOrcado": "325566275.23"
+      },
+      "totais_silver": {
+        "valorOrcado": "325566275.23"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 6,
+      "competencia": "2026-06",
+      "data_posicao": "2026-06-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 219,
+      "registros_silver": 219,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "35ebcb8edadbea8e0c50aa523adab3fdfa85b31647e4bbfd9130fcbafb07c571",
+      "bytes_bronze": 41758,
+      "bytes_silver": 20572,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-06.parquet",
+      "totais_bronze": {
+        "valorOrcado": "325628025.23"
+      },
+      "totais_silver": {
+        "valorOrcado": "325628025.23"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 7,
+      "competencia": "2026-07",
+      "data_posicao": "2026-07-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 222,
+      "registros_silver": 222,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "709ccfbadfac26f4986990dd3ffbb4aaa13f784703b35b37a5e4cd76959fd37b",
+      "bytes_bronze": 42361,
+      "bytes_silver": 20812,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-07.parquet",
+      "totais_bronze": {
+        "valorOrcado": "327481905.11"
+      },
+      "totais_silver": {
+        "valorOrcado": "327481905.11"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 8,
+      "competencia": "2026-08",
+      "data_posicao": "2026-08-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 223,
+      "registros_silver": 223,
+      "duplicatas_preservadas": 8,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "dc0add1a9d5725c48c12d95c1897e400fd6966df1e884d24638fd969a5ae2031",
+      "bytes_bronze": 42565,
+      "bytes_silver": 20846,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-08.parquet",
+      "totais_bronze": {
+        "valorOrcado": "327681905.11"
+      },
+      "totais_silver": {
+        "valorOrcado": "327681905.11"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 9,
+      "competencia": "2026-09",
+      "data_posicao": "2026-09-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 223,
+      "registros_silver": 223,
+      "duplicatas_preservadas": 7,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "173ab4d7f367e04df47094a10c1cb9b2a0199c6d74a1eaa6860a65bd8a31e4e5",
+      "bytes_bronze": 42566,
+      "bytes_silver": 20857,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-09.parquet",
+      "totais_bronze": {
+        "valorOrcado": "327802957.63"
+      },
+      "totais_silver": {
+        "valorOrcado": "327802957.63"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 10,
+      "competencia": "2026-10",
+      "data_posicao": "2026-10-31",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 224,
+      "registros_silver": 224,
+      "duplicatas_preservadas": 7,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "cfc270ef158c3526e322dd9f4eac7acb43c508b6bfaf5cf23a90669ca5308dfb",
+      "bytes_bronze": 42776,
+      "bytes_silver": 20941,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-10.parquet",
+      "totais_bronze": {
+        "valorOrcado": "328870203.39"
+      },
+      "totais_silver": {
+        "valorOrcado": "328870203.39"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 11,
+      "competencia": "2026-11",
+      "data_posicao": "2026-11-30",
+      "periodo_completo": true,
+      "granularidade": "snapshot",
+      "registros_bronze": 224,
+      "registros_silver": 224,
+      "duplicatas_preservadas": 7,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "33ad77ec51794208e3ae2bc8dde7088357c2217952978631aa7f1bb02d637228",
+      "bytes_bronze": 42776,
+      "bytes_silver": 20945,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-11.parquet",
+      "totais_bronze": {
+        "valorOrcado": "329086120.76"
+      },
+      "totais_silver": {
+        "valorOrcado": "329086120.76"
+      },
+      "status": "ok"
+    },
+    {
+      "endpoint": "receitasOrcadas",
+      "exercicio": 2026,
+      "mes": 12,
+      "competencia": "2026-12",
+      "data_posicao": "2026-12-02",
+      "periodo_completo": false,
+      "granularidade": "snapshot",
+      "registros_bronze": 225,
+      "registros_silver": 225,
+      "duplicatas_preservadas": 7,
+      "arquivo_vazio": false,
+      "nulos_monetarios": {},
+      "hash_origem": "ed52f02bc0f435758b18fae54d9b4324010b6b40aa0d6ab538fcc2567346a449",
+      "bytes_bronze": 42968,
+      "bytes_silver": 21024,
+      "arquivo_silver": "data/silver/carambei/receitasOrcadas/2026/2026-12.parquet",
+      "totais_bronze": {
+        "valorOrcado": "329313120.76"
+      },
+      "totais_silver": {
+        "valorOrcado": "329313120.76"
+      },
+      "status": "ok"
+    }
+  ],
+  "status": "ok"
+}

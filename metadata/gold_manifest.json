@@ -1,0 +1,107 @@
+{
+  "status": "ok",
+  "particoes": 120,
+  "registros_silver": 35134,
+  "registros_gold_fatos": 9867,
+  "conflitos_preservados": [
+    {
+      "dimensao": "dOrgao",
+      "chave_original": "[\"Carambei\",2025,\"5\"]",
+      "variantes": 2
+    },
+    {
+      "dimensao": "dUnidade",
+      "chave_original": "[\"Carambei\",2025,\"5\",\"4\"]",
+      "variantes": 2
+    },
+    {
+      "dimensao": "dFonteRecurso",
+      "chave_original": "[\"Carambei\",2025,\"880\"]",
+      "variantes": 2
+    },
+    {
+      "dimensao": "dUnidade",
+      "chave_original": "[\"Carambei\",2026,\"11\",\"2\"]",
+      "variantes": 2
+    },
+    {
+      "dimensao": "dUnidade",
+      "chave_original": "[\"Carambei\",2026,\"11\",\"4\"]",
+      "variantes": 2
+    },
+    {
+      "dimensao": "dFonteRecurso",
+      "chave_original": "[\"Carambei\",2026,\"880\"]",
+      "variantes": 2
+    }
+  ],
+  "tabelas": [
+    {
+      "tabela": "dCalendario",
+      "registros": 730,
+      "bytes": 55851,
+      "sha256": "20f50ea87b3acdcab8f50b2a074ff5f6973fd4170a8843c5ed6413888f785fc3"
+    },
+    {
+      "tabela": "dOrgao",
+      "registros": 31,
+      "bytes": 4424,
+      "sha256": "0d1a56e3a0d72ae4ead63d74b4e0b8ebbf4b122c571751d1e50e48c6158d2d06"
+    },
+    {
+      "tabela": "dUnidade",
+      "registros": 106,
+      "bytes": 26578,
+      "sha256": "ed826647391054278991e200f79eafece4944ff7ad54edd466be747aca5aecda"
+    },
+    {
+      "tabela": "dFonteRecurso",
+      "registros": 130,
+      "bytes": 23496,
+      "sha256": "9b3cba93f47dc2c0ef8466b21676d773286b8778fdf5983261fc908f7c24b9b5"
+    },
+    {
+      "tabela": "dContaReceita",
+      "registros": 332,
+      "bytes": 69338,
+      "sha256": "25ee6793740b9720794fdb1e496b42782677ebe533de7e96370b9b91241bf23a"
+    },
+    {
+      "tabela": "fDespesas",
+      "registros": 1880,
+      "bytes": 567590,
+      "sha256": "3a41cae5d02cb7d10ed4216dd1b95979345ff4cd781572899e254d7d83c1197b"
+    },
+    {
+      "tabela": "fReceitas",
+      "registros": 1794,
+      "bytes": 354381,
+      "sha256": "fe0837aede47936ef253508f987b91eb5f4ad71229ca4bb3d5aee5cbafda795b"
+    },
+    {
+      "tabela": "fRestosPagar",
+      "registros": 2040,
+      "bytes": 699870,
+      "sha256": "3b9fb6610d6daa6bcc0cdee1e87e35ad0ba0b3fd5e6afd67061a9e5e33e7352d"
+    },
+    {
+      "tabela": "fDespesasOrcadas",
+      "registros": 1236,
+      "bytes": 241688,
+      "sha256": "bbba66a97c7378012edf861b1d9f68d64be5a743c16ba317638e41611eeeefcf"
+    },
+    {
+      "tabela": "fReceitasOrcadas",
+      "registros": 2917,
+      "bytes": 567909,
+      "sha256": "169c0fc70c0ae02cc3efdc3031816bb5060709b2da9456e56be3d2fdfda5822a"
+    },
+    {
+      "tabela": "fQualidadeDados",
+      "registros": 120,
+      "bytes": 9814,
+      "sha256": "a4745e301ee1c730386c808d52937b17e96215122dd4547e56bdab80acb83da2"
+    }
+  ],
+  "requisicoes_api": 0
+}

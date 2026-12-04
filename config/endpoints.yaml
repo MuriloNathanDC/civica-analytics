@@ -1,0 +1,26 @@
+﻿api:
+  base_url: https://carambei.atende.net/api/WCPDadosAbertos
+  intervalo: 10
+  timeout: 180
+  tentativas: 6
+  espera_retry: 65
+
+endpoints:
+  despesas:
+    ano_inicial: 2006
+    granularidade: movimentacao
+  receitas:
+    ano_inicial: 2013
+    granularidade: movimentacao
+  despesaRestos:
+    ano_inicial: 2014
+    granularidade: snapshot
+  despesasOrcadas:
+    ano_inicial: 2006
+    granularidade: snapshot
+  receitasOrcadas:
+    ano_inicial: 2013
+    granularidade: snapshot
+
+incremental:
+  meses: 3
